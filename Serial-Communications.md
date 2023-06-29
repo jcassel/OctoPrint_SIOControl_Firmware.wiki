@@ -19,3 +19,19 @@ All commands must end with a new line character (\n) If the command is recognize
 * `GS `: Will force an IO status report.
 
 _Note that if a command starting with an "N" or "M115" is sent the firmware should issue a disconnect command to the host. This is meant to help when your octoprint setup tries to connect to the SIO Device thinking it is the printer._
+
+
+### Extended Command set for Wifi support
+
+Wifi is in the firmware for both the ESP8266 and ESP32 versions. This is enabled through a #define. Once enabled initial setup is through Serial. Or by connecting to it in AP mode. For serial setup, these are the related commands. 
+
+* `WF` [command data]: General format for Wifi Related commands. 
+* `WF netstat`: returns network information. IP,SubNet, and Gateway 
+* `WF set [name] [value]` use to set specific named settings related to Wifi. 
+- * `WF set wifimode [value]` sets the mode of the wifi system. Possible values are "STA" or "AP". STA is what is needed when connecting to a wifi router. AP is the default and will force the MCU to create a connection point you can connect directly to. 
+- * `WF set ssid [value]` sets the ssid to connect to. This is the name of your wifi routers access point.
+- * `WF set password [value]` sets the password needed for connecting to the ssid 
+- * `WF set hostname [value]` sets the name of the device on the network
+- * `WF set attempts [value]` sets the number(an integer value, 10 is a good setting) of times to attempt to connect to the wifi router. 
+- * `WF set attemptdelay [value]` sets the time in-between connection attempts (In Milliseconds).
+- * `WF set apPassword [value]` sets the password for the user that connects to the device web interface. User name is admin by default. Also the password for the AP connection if set as AP. 
