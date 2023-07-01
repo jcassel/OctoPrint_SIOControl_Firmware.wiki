@@ -1,2 +1,1 @@
-[SIO_ESP12F_Relay_X2](https://github.com/jcassel/OctoPrint_SIOControl_Firmware/tree/main/SIO_ESP12F_Relay_X2)
-This version is built around a board that is based on the ESP12F(esp8266). It has is also currently the only version of the firmware that supports Wifi setup.
+This version is built around a board that is based on the ESP12F(esp8266). It has is also currently the only version of the firmware that supports Wifi setup. 
