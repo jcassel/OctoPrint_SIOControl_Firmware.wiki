@@ -1,1 +1,7 @@
-*** SIO_ESP32WRM_Relay_X4
+### [SIO_ESP32WRM_Relay_X4](https://github.com/jcassel/OctoPrint_SIOControl_Firmware/tree/main/SIO_ESP32WRM_Relay_X4)
+This version is built around the ESP32 WROOM 32E chip. It currently only supports Serial configuration but will get an update to allow for Wifi configuration soon. The only real difference between this one and the X2 is the number of relays and the number of IO setup for general use. 
+
+UART cable connection to this board is fairly simple because there is a header that makes it accessible. The pinout order it marked on the bottom of the board which is useful until you have your board in a case where its not easy or convenient to look at the bottom of the board. The header row is the single one at the center line of the ESP32. 
+
+You can make the connection as shown here.![ESP32WMR Relay x4 UART Connection with +5v](#ESP32WMR_Relay_x4_UART_Connection1)
+
