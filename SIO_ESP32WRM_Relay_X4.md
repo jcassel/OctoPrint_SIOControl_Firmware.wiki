@@ -3,5 +3,5 @@ This version is built around the ESP32 WROOM 32E chip. It currently only support
 
 UART cable connection to this board is fairly simple because there is a header that makes it accessible. The pinout order it marked on the bottom of the board which is useful until you have your board in a case where its not easy or convenient to look at the bottom of the board. The header row is the single one at the center line of the ESP32. 
 
-You can make the connection as shown here.![ESP32WMR Relay x4 UART Connection with +5v](Media/ESP32WMR_Relay_x4_UART_Connection1.jpg)
+You can make the connection as shown here.![ESP32WMR Relay x4 UART Connection with +5v](../../Media/ESP32WMR_Relay_x4_UART_Connection1.jpg)
 
