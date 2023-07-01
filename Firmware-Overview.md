@@ -7,7 +7,7 @@ This version is built around the ESP32 WROOM 32E chip. It currently only support
 ### [SIO_ESP32WRM_Relay_X4](https://github.com/jcassel/OctoPrint_SIOControl_Firmware/tree/main/SIO_ESP32WRM_Relay_X4)
 This version is built around the ESP32 WROOM 32E chip. It currently only supports Serial configuration but will get an update to allow for Wifi configuration soon. The only real difference between this one and the X2 is the number of relays and the number of IO setup for general use. 
 
-#### Libraries and versions used
+### Libraries and versions used
 * Using library 	ArduinoJson at version 6.19.0 
 * Using library 	SPIFFS at version 1.0 
 * Using library 	FS at version 1.0 
