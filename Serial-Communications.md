@@ -23,7 +23,9 @@ _Note that if a command starting with an "N" or "M115" is sent the firmware shou
 
 ### Extended Command set for Wifi support
 
-Wifi is in the firmware for both the ESP8266 and ESP32 versions. This is enabled through a #define. Once enabled initial setup is through Serial. Or by connecting to it in AP mode. For serial setup, these are the related commands. 
+Note that you must uncomment "//#define ENABLE_WIFI_SUPPORT" to enable the wifi support. Additionally, you must upload the webpages in the data folder or its pretty much useless and will likely cause some level of noise in the serial line due to it sending out related debug messages until you set it up properly. 
+
+Wifi is in the firmware for both the ESP8266 and ESP32WMR_relay_X2 versions. This is enabled through a #define. Once enabled initial setup is through Serial. Or by connecting to it in AP mode. For serial setup, these are the related commands. 
 
 * `WF` [command data]: General format for Wifi Related commands. 
 * `WF netstat`: returns network information. IP,SubNet, and Gateway 
