@@ -14,13 +14,13 @@ I have had good success using the UART Power to run both dry contact inputs and 
 IO Layout is as follows.
 if you don't make any changes to the config, this you have 2 on board relays, 2 built in LEDs. One LED(red) is on the ESP Chip. It is also the one that is piped up to the lid in the encloser design and is both IO0 for setup and native IO0  the other is IO3(blue) and this one is just on the main board. This IO (native IO16) point is also available via the header (p3). 
 
-IO0 = Native IO 3; Built in LED (Red on the Esp8266 carrier) 
-IO1 = Native IO 5; Relay 1 (Associated to D1 LED on the board near the DC Voltage Input Terminals)
-IO2 = Native IO 4; Relay 2 (Associated to D4 LED on the board near the DC Voltage Input Terminals)
-IO3 = Native IO 16; Blue LED (D 7 also located near the DC Voltage input Terminals) 
-IO4 = Native IO 14; By default configured as an Input is available on header (p3)
-IO5 = Native IO 12; By default configured as an Input is available on header (p3) 
-IO6 = Native IO 13; By default configured as an Input is available on header (p3) 
+* IO0 = Native IO 3; Built in LED (Red on the Esp8266 carrier) 
+* IO1 = Native IO 5; Relay 1 (Associated to D1 LED on the board near the DC Voltage Input Terminals)
+* IO2 = Native IO 4; Relay 2 (Associated to D4 LED on the board near the DC Voltage Input Terminals)
+* IO3 = Native IO 16; Blue LED (D 7 also located near the DC Voltage input Terminals) 
+* IO4 = Native IO 14; By default configured as an Input is available on header (p3)
+* IO5 = Native IO 12; By default configured as an Input is available on header (p3) 
+* IO6 = Native IO 13; By default configured as an Input is available on header (p3) 
 
 Native IO0 is available in 2 places on header P4, (this io point should be used with caution as if it is brought low on power up, it will put the chip into programming mode. This IO point is not part of the configurable IO set. 
 
