@@ -11,7 +11,7 @@ The general recommendation when using an external power source, is to just leave
 I have had good success using the UART Power to run both dry contact inputs and to drive onboard relays.
 
 ### Board IO assignments 
-In the base firmware 14 IO Points are assigned and ready for use. 4 of these can only be used as inputs, 3 are assigned as outputs 2 for the on board relays and 1 is mapped to the onboard LED(Also available by pin header) 
+In the base firmware 14 IO Points are assigned and ready for use. 4 of these can only be used as inputs, 3 are assigned as outputs. 2 for the on board relays and 1 is mapped to the onboard LED(Also available by pin header)
 
 Pin numbers are marked on the underside of the board. 
 
