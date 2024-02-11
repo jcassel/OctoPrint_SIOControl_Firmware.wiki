@@ -10,4 +10,26 @@ The general recommendation when using an external power source, is to just leave
 
 I have had good success using the UART Power to run both dry contact inputs and to drive onboard relays.
 
+### Board IO assignments 
+In the base firmware 14 IO Points are assigned and ready for use. 4 of these can only be used as inputs, 3 are assigned as outputs 2 for the on board relays and 1 is mapped to the onboard LED(Also available by pin header) 
+
+Pin numbers are marked on the underside of the board. 
+
+* [Pin] ---- [S IO] ---- [Type]
+*  34  ----   IO 0  ---- Input only (Firmware expects this to be wired as a pull up) 
+*  35  ----   IO 1  ---- Input only (Firmware expects this to be wired as a pull up) 
+*  36(svp)-   IO 2  ---- Input only (Firmware expects this to be wired as a pull up) 
+*  39(svn)-   IO 3  ---- Input only (Firmware expects this to be wired as a pull up) 
+*   0  ----   IO 4  ---- Input(must be high on startup) Also wired to button on board for easy firmware upload.
+*   5  ----   IO 5  ---- Input
+*  12  ----   IO 6  ---- Input
+*  13  ----   IO 7  ---- Input
+*  14  ----   IO 8  ---- Input
+*  33  ----   IO 9  ---- Input
+*  25  ----   IO 10 ---- Input
+*  16  ----   IO 11 ---- Output(Relay 1 active High)
+*  17  ----   IO 12 ---- Output(Relay 2 active High)
+*  23  ----   IO 13 ---- Output(Status LED-Active Low)
+
+
 
