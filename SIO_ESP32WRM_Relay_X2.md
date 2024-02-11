@@ -32,4 +32,9 @@ Pin numbers are marked on the underside of the board.
 *  23  ----   IO 13 ---- Output(Status LED-Active Low)
 
 
+When looking at the top of the board, it can be disorienting to id the pins. This image should help. 
+![ControlboardIOHelpTopViewMarked](https://github.com/jcassel/OctoPrint_SIOControl_Firmware/assets/12872876/444e72b7-0e73-43d4-9213-5211782968d5)
+
+
+
 
