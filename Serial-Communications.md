@@ -45,12 +45,18 @@ Wifi is in the firmware for both the ESP8266 and ESP32WMR_relay_X2 versions. Thi
 - * `WF set password [value]` sets the password needed for connecting to the ssid 
 - * `WF set hostname [value]` sets the name of the device on the network
 - * `WF set attempts [value]` sets the number(an integer value, 10 is a good setting) of times to attempt to connect to the wifi router. 
-- * `WF set attemptdelay [value]` sets the time in-between connection attempts (In Milliseconds).
+- * `WF set attempt delay [value]` sets the time in-between connection attempts (In Milliseconds).
 - * `WF set apPassword [value]` sets the password for the user that connects to the device web interface. User name is admin by default. Also the password for the AP connection if set as AP. 
 
 ### SIO Serial Responses
-* `OK`
-* `OK`
-* `OK`
-* `OK`
-* `OK`
+* `OK` ACK response for any recognized command. This is sent when I command is recognized as a known command.
+* `DG` Prefix for debug messages. Generally ignored by the SIO Control plugin.
+* `IO` Prefix for digital IO states. 
+* `CP` Prefix for the compatibility string. This much match what the SIO Control PlugIn it expecting or it will log the error and disconnect. Is part of the VC command response.
+* `VI` Prefix for SIO firmware name and version report. Is part of the VC command response.
+* `IC` Prefix for io pint count 
+* `RR` Indicates that the micro contoller is ready to take commands. This is sent at start up and again at an interval 3x the SI report interval.
+* `IT` Prefix for IO Type string report. Response to IOT Command.
+* `FS` Prefix for Microcontroller flash configuration. Not all firmware supports this response. Is part of the VC command response.
+* `XT` This is used for extended response and should be followed by a well known extended response code.
+
