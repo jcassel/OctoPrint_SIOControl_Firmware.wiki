@@ -60,3 +60,24 @@ Wifi is in the firmware for both the ESP8266 and ESP32WMR_relay_X2 versions. Thi
 * `FS` Prefix for Microcontroller flash configuration. Not all firmware supports this response. Is part of the VC command response.
 * `XT` This is used for extended response and should be followed by a well known extended response code.
 
+### SIO Sub PlugIn Command/Response [XT]
+When developing a subplugin that requires special responses from the microcontroller. You should prefix all responses with "XT ". As a convention the next 3 characters will be reserved for unique sequences related to specific output. If you require the use and designation of a repons sequence, please make a request in the [Discussions space here in Github](https://github.com/jcassel/OctoPrint_SIOControl_Firmware/discussions). Or make note of it in your Firmware Pull Request. 
+
+Note that as of this writing, the below list of Unique sequences are reserved for works in progress.
+- DHT
+- PWM
+- I2C 
+
+Avoid already acquired response codes to ensure forward response compatibility. 
+
+Example use case: 
+Support for DHT sensors that output temperature and Humidity values.
+
+The in development response to report this data is: `XT DHT n tt.tt hh.hh` 
+
+Where `n` is the sensor number, `t` are values for temperature and, `h` are values for humidity. 
+
+
+
+
+
