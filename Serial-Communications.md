@@ -9,7 +9,17 @@ All commands must end with a new line character (\n) If the command is recognize
 * `VC `: Returns the version and compatibility messaging. This is used by the Octoprint_SIOPlugin to determine if it is a compatible device.
 * `IC `: Returns the number of IO points being monitored.
 * `debug `[0/1] : Turns on[1] or off[0] debug information output. Should not be used while connected to Octoprint SIOControl. This setting is not maintained through restarts of the device.
-* `CIO [io pattern] `: Used to set the IO types for the configured IO points. [io pattern] is an string of integers as a single value. For example: 1,1,1,1,5,5,5,5,5,5,5,2,2,2 (this sets the first 4 io points to Input(Floating), the next 7 to Input_PullUp and the last 3 as Output) In most cases, there are 4 possible values that can be used for each type. 1=input, 2=output, 5=input_Pullup, 9=input_pulldown, 18=Output_open_drain,-2=PWM. Not all devices support all of the types listed. 1,2,5, and 9 are supported in most cases. Some IO points on a device may not support PullUp or PullDown. This setting is not maintained through restarts of the device unless settings are stored using `SIO` command.
+* `CIO [io pattern] `: Used to set the IO types for the configured IO points. [io pattern] is an string of integers as a single value. For example: 1,1,1,1,5,5,5,5,5,5,5,2,2,2 (this sets the first 4 io points to Input(Floating), the next 7 to Input_PullUp and the last 3 as Output) In most cases, there are 4 possible values that can be used for each type.
+  - [1]=INPUT
+  - [2]=OUTPUT
+  - [5]=INPUT_PULLUP
+  - [9]=INPUT_PULLDOWN
+  - [18]=OUTPUT_OPEN_DRAIN
+  - [-2]=OUTPUT_PWM  Use of PWM must be enabled in the firmware. ESP32 firmware samples are the only ones with this feature included.
+  - [-3]=INPUT_DHT*  Use of DHT must be enabled in the firmware. ESP32 firmware samples are the only ones with this feature included.
+    
+    Not all devices support all of the types listed. 1,2,5, and 9 are supported in most cases. Some IO points on a device may not support PullUp or 
+    PullDown. This setting is not maintained through restarts of the device unless settings are stored using `SIO` command.
 * `SIO` : Stores current IO point type settings to local storage. This causes current IO point types to be maintained through restarts of the device. The default IO configuration will be over ridden at startup by the new settings. Depending on how you flash your device, this maybe retained through flashing. 
 * `IO [#] [0/1] `: Sets an IO point {#:position in IO pattern] to a logic level [0:low] [1:HIGH]. Example: "IO 9 1" will set the io point 9 to High
 * `IOT `: Outputs the current IO Point types pattern as a single string of integers, each character # represents a configured IO point. Format for reply is "IT:#"  where the # is a point type integer value 1,2,5,9,18,-2. There will be a # for each available IO point. 
@@ -37,3 +47,10 @@ Wifi is in the firmware for both the ESP8266 and ESP32WMR_relay_X2 versions. Thi
 - * `WF set attempts [value]` sets the number(an integer value, 10 is a good setting) of times to attempt to connect to the wifi router. 
 - * `WF set attemptdelay [value]` sets the time in-between connection attempts (In Milliseconds).
 - * `WF set apPassword [value]` sets the password for the user that connects to the device web interface. User name is admin by default. Also the password for the AP connection if set as AP. 
+
+### SIO Serial Responses
+* `OK`
+* `OK`
+* `OK`
+* `OK`
+* `OK`
