@@ -16,3 +16,4 @@ This version is built around the ESP32 WROOM 32E chip. It currently only support
 * Using library 	WebServer at version 1.0 
 * Using library 	NTPClient at version 3.2.0 
 * Using library 	Time at version 1.6.1 
+* Using library         [ESP32_FastPWM 1.1.0](https://github.com/khoih-prog/ESP32_FastPWM?tab=readme-ov-file)
