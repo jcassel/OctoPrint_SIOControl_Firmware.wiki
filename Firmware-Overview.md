@@ -17,3 +17,11 @@ This version is built around the ESP32 WROOM 32E chip. It currently only support
 * Using library 	NTPClient at version 3.2.0 
 * Using library 	Time at version 1.6.1 
 * Using library         [ESP32_FastPWM 1.1.0](https://github.com/khoih-prog/ESP32_FastPWM?tab=readme-ov-file)
+
+
+## Prerequisites for compiling the ESP32 versions.
+
+1. [`Arduino IDE 1.8.19+` for Arduino](https://github.com/arduino/Arduino). [![GitHub release](https://img.shields.io/github/release/arduino/Arduino.svg)](https://github.com/arduino/Arduino/releases/latest)
+2. [`ESP32 Core 2.0.6+`](https://github.com/espressif/arduino-esp32) for ESP32-based boards. [![Latest release](https://img.shields.io/github/release/espressif/arduino-esp32.svg)](https://github.com/espressif/arduino-esp32/releases/latest/).
+
+
