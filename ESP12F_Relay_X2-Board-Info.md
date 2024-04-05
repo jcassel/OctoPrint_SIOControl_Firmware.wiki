@@ -11,7 +11,7 @@ The general recommendation when using an external power source, is to just leave
 
 I have had good success using the UART Power to run both dry contact inputs and to drive onboard relays.
 
-IO Layout is as follows.
+### Board IO assignments 
 if you don't make any changes to the config, this you have 2 on board relays, 2 built in LEDs. One LED(red) is on the ESP Chip. It is also the one that is piped up to the lid in the encloser design and is both IO0 for setup and native IO0  the other is IO3(blue) and this one is just on the main board. This IO (native IO16) point is also available via the header (p3). 
 
 * IO0 = Native IO 3; Built in LED (Red on the Esp8266 carrier) 
