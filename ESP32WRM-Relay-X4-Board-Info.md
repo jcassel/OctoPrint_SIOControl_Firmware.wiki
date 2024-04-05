@@ -12,4 +12,30 @@ The general recommendation when using an external power source, is to just leave
 
 
 
+### Board IO assignments 
+In the base firmware 14 IO Points are assigned and ready for use. 4 of these can only be used as inputs, 3 are assigned as outputs. 2 for the on board relays and 1 is mapped to the onboard LED(Also available by pin header)
+
+Pin numbers are marked on the underside of the board. 
+
+* [Pin] ---- [S IO] ---- [Type]
+*  34  ----   IO 0  ---- Input only (Firmware expects this to be wired as a pull up) 
+*  35  ----   IO 1  ---- Input only (Firmware expects this to be wired as a pull up) 
+*  36(svp)-   IO 2  ---- Input only (Firmware expects this to be wired as a pull up) 
+*  39(svn)-   IO 3  ---- Input only (Firmware expects this to be wired as a pull up) 
+*   0  ----   IO 4  ---- Input(must be high on startup) Also wired to button on board for easy firmware upload.
+*   5  ----   IO 5  ---- general IO Important note.. Will output a PWM signal on boot. Should not have any affect if configured as an input.
+*  12  ----   IO 6  ---- general IO Important note.. boot will fail if this is pulled high during boot.
+*  13  ----   IO 7  ---- general IO touch capable
+*  14  ----   IO 8  ---- general IO Important note.. Will output a PWM signal on boot. Should not have any affect if configured as an input.
+*  16  ----   IO 9  ---- general IO (RXD 2)
+*  17  ----   IO 10 ---- general IO (TXD 2)
+*  26  ----   IO 11 ---- Output(Relay 1 active High)
+*  25  ----   IO 12 ---- Output(Relay 2 active High)
+*  33  ----   IO 13 ---- Output(Relay 3 active High)
+*  32  ----   IO 14 ---- Output(Relay 4 active High)
+*  23  ----   IO 15 ---- Output(Status LED-Active Low)
+
+
+
+
 
