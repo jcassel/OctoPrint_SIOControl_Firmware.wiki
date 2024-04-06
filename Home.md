@@ -1,7 +1,7 @@
 # Welcome to the OctoPrint_SIOControl_Firmware wiki!
 
 - [Firmware Overview](./Firmware-Overview)
-- [Serial Communications](./Details for Serial Communications)
+- [Serial Communications](./Details-for-Serial-Communications)
 - [SIO_ESP12F_Relay_X2/ESP8266](./ESP12F_Relay_X2-Board-Info)
 - [SIO_ESP32WRM_Relay_X2/SIO_ESP32WRM](./ESP32WRM-Relay-X2-Board-Info)
 - [SIO_ESP32WRM_Relay_X4/SIO_ESP32WRM](./ESP32WRM-Relay-X4-Board-Info)
