@@ -73,11 +73,12 @@ Avoid already acquired response codes to ensure forward response compatibility.
 Example use case: 
 Support for DHT sensors that output temperature and Humidity values.
 
-The in development response to report this data is: `XT DHT n tt.tt hh.hh` 
+The in development response to report this data is: `XT DHT n x ttt.tt hh.hh` 
 
-Where `n` is the sensor number, `t` are values for temperature and, `h` are values for humidity. 
+Where `n` is the sensor number, 'x' is the io number(could be multiple characters), `t` are values for temperature and, `h` are values for humidity. 
 
-
+For example: 'XT DHT 0 4 29.10 42.90'
+Showing a report for a dht sensor configured as the first of 4 posible. [0] using io [4] with a temperature value of [28.10]C and a Humidity value of [42.90]% 
 
 
 
