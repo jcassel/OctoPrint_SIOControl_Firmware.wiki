@@ -6,6 +6,7 @@ You know you have this issue if you do a lookup in your terminal to see what por
 `dmesg | grep tty`
 
 And you get a message that includes something like this:
+
 `usbfs: interface 0 claimed by ch341 while 'brltty'`
 
 To remove the driver, just remove the brltty package.
