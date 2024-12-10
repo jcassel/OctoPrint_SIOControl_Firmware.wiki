@@ -13,7 +13,10 @@ To remove the driver, just remove the brltty package.
 
 `sudo apt remove brltty`
 
-Once removed you will have to unplug and replug in your SIO Controller board. 
+If you don't want to remove it for some reason... Maybe you need it. You can try this.
+`sudo systemctl stop brltty; sudo systemctl disable brltty`
+
+Once removed or disabled, you will have to unplug and replug in your SIO Controller board. 
 
 You should now get the port for the SIO Controller listed in OctoPrint as `/dev/ttyUSB0`
 
