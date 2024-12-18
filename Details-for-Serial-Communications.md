@@ -15,8 +15,9 @@ All commands must end with a new line character (\n) If the command is recognize
   - [5]=INPUT_PULLUP
   - [9]=INPUT_PULLDOWN
   - [18]=OUTPUT_OPEN_DRAIN
-  - [-2]=OUTPUT_PWM  Use of PWM must be enabled in the firmware. ESP32 firmware samples are the only ones with this feature included.
-  - [-3]=INPUT_DHT*  Use of DHT must be enabled in the firmware. ESP32 firmware samples are the only ones with this feature included.
+  - [-2]=OUTPUT_PWM  Use of PWM must be enabled in the firmware. ESP32 firmware v1.1.6+.
+  - [-3]=INPUT_DHT  Use of DHT must be enabled in the firmware. ESP32 firmware v1.1.6+.
+  - [-4]=INPUT_DS18B20  Use of DHT must be enabled in the firmware. ESP32 firmware v1.1.6+.
     
     Not all devices support all of the types listed. 1,2,5, and 9 are supported in most cases. Some IO points on a device may not support PullUp or 
     PullDown. This setting is not maintained through restarts of the device unless settings are stored using `SIO` command.
