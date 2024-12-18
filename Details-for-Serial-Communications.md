@@ -65,20 +65,29 @@ When developing a subplugin that requires special responses from the microcontro
 
 Note that as of this writing, the below list of Unique sequences are reserved for works in progress.
 - DHT
+- DS18B20
 - PWM
 - I2C 
 
 Avoid already acquired response codes to ensure forward response compatibility. 
 
-Example use case: 
+### Example use case: 
 Support for DHT sensors that output temperature and Humidity values.
 
-The in development response to report this data is: `XT DHT n x ttt.tt hh.hh` 
+The output response is: `XT DHT n x ttt.tt hh.hh` 
 
-Where `n` is the sensor number, 'x' is the io number(could be multiple characters), `t` are values for temperature and, `h` are values for humidity. 
+Where `n` is the sensor number, `x` is the io number(could be multiple characters), `t` are values for temperature and, `h` are values for humidity. 
 
-For example: 'XT DHT 0 4 29.10 42.90'
-Showing a report for a dht sensor configured as the first of 4 posible. [0] using io [4] with a temperature value of [28.10]C and a Humidity value of [42.90]% 
+An output like: `XT DHT 0 4 29.10 42.90`
+Is showing a report for a dht sensor configured as the first of 4 posible. [0] using io [4] with a temperature value of [28.10]C and a Humidity value of [42.90]% 
 
+### Example use case:
+Support for DS18B20 sensors that output a temperature in Celsius 
 
+The output response is: `XT DS18B20 n x ttt.tt`
+
+Where `n` is the sensor number, `x` is the one wire io number (could be multiple characters), `t` are values for temperature. 
+
+An output like: `XT DS18B20 0 6 28.50` 
+This shows a report for a configured DS18B20 oneWire sensor on IO [6], sensor [0] and a temperature value of 28.5 Deg Celsius.   
 
