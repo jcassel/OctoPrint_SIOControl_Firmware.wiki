@@ -9,9 +9,9 @@ All commands must end with a new line character (\n) If the command is recognize
 * `VC `: Returns the version and compatibility messaging. This is used by the Octoprint_SIOPlugin to determine if it is a compatible device.
 * `IC `: Returns the number of IO points being monitored.
 * `debug `[0/1] : Turns on[1] or off[0] debug information output. Should not be used while connected to Octoprint SIOControl. This setting is not maintained through restarts of the device.
-* `CIO [io pattern] `: Used to set the IO types for the configured IO points. [io pattern] is an string of integers as a single value. For example: 1,1,1,1,5,5,5,5,5,5,5,2,2,2 (this sets the first 4 io points to Input(Floating), the next 7 to Input_PullUp and the last 3 as Output) In most cases, there are 4 possible values that can be used for each type.
+* `CIO [io pattern] `: Used to set the IO types for the configured IO points. [io pattern] is an string of integers as a single value. For example: 1,1,1,1,5,5,5,5,5,5,5,3,3,3 (this sets the first 4 io points to Input(Floating), the next 7 to Input_PullUp and the last 3 as Output) In most cases, there are 4 possible values that can be used for each type.
   - [1]=INPUT
-  - [2]=OUTPUT
+  - [3]=OUTPUT
   - [5]=INPUT_PULLUP
   - [9]=INPUT_PULLDOWN
   - [18]=OUTPUT_OPEN_DRAIN
